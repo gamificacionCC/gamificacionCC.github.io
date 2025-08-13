@@ -282,17 +282,272 @@
         }
 
         @media (max-width: 768px) {
-            .comparison-table {
-                grid-template-columns: 1fr;
+            .container {
+                padding: 10px;
             }
-            
+
+            header {
+                padding: 20px 15px;
+                margin-bottom: 20px;
+            }
+
+            .game-icon {
+                font-size: 3rem;
+            }
+
             h1 {
                 font-size: 2rem;
+                margin: 15px 0;
             }
-            
+
+            .section {
+                margin: 20px 0;
+                padding: 20px 15px;
+            }
+
+            .section-header {
+                flex-wrap: wrap;
+                gap: 10px;
+                justify-content: space-between;
+            }
+
+            .section-icon {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.4rem;
+                flex: 1;
+                min-width: 200px;
+            }
+
+            .click-indicator {
+                font-size: 0.8rem;
+                padding: 3px 10px;
+            }
+
+            .comparison-table {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .table-card {
+                padding: 15px;
+                font-size: 0.9rem;
+            }
+
+            .piano-stairs {
+                padding: 20px 10px;
+            }
+
+            .piano-keys {
+                gap: 2px;
+                margin: 15px 0;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .key {
+                width: 30px;
+                height: 90px;
+            }
+
+            .key.black {
+                width: 20px;
+                height: 60px;
+                margin: 0 -10px;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                margin: 20px 0;
+            }
+
+            .benefit-card {
+                padding: 20px 15px;
+            }
+
+            .proposal-section {
+                padding: 25px 15px;
+                margin: 20px 0;
+            }
+
+            .basketball-hoop {
+                font-size: 2.5rem;
+                margin: 15px 10px;
+            }
+
             .level-system {
                 flex-direction: column;
                 align-items: center;
+                gap: 15px;
+                margin: 20px 0;
+            }
+
+            .level {
+                min-width: 250px;
+                width: 90%;
+                padding: 15px;
+            }
+
+            .floating-elements {
+                font-size: 1.5rem;
+            }
+
+            #score {
+                font-size: 1.5rem;
+                margin: 15px 0;
+            }
+
+            /* Mejoras específicas para móvil */
+            .section:hover {
+                transform: none;
+            }
+
+            .section.active {
+                box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            }
+
+            .table-card:hover {
+                transform: none;
+            }
+
+            .level:hover {
+                transform: none;
+            }
+
+            .basketball-hoop:hover {
+                transform: scale(1.05);
+            }
+
+            /* Espaciado mejorado para el contenido de las secciones */
+            .section-content {
+                margin-top: 15px;
+            }
+
+            .section-content h3 {
+                font-size: 1.3rem;
+                margin-bottom: 15px;
+            }
+
+            .section-content h4 {
+                font-size: 1.1rem;
+                margin-bottom: 10px;
+            }
+
+            .section-content p {
+                font-size: 0.95rem;
+                line-height: 1.5;
+                margin-bottom: 15px;
+            }
+
+            .section-content ul {
+                font-size: 0.9rem;
+                line-height: 1.4;
+            }
+
+            .section-content li {
+                margin-bottom: 8px;
+            }
+
+            /* Ajustes para el grid de ABJ */
+            .section-content div[style*="grid-template-columns: 1fr 1fr"] {
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+                gap: 20px !important;
+            }
+
+            /* Ajustes para los hoops de básquet */
+            .section-content div[style*="display: flex"][style*="justify-content: space-around"] {
+                flex-direction: column !important;
+                align-items: center !important;
+                gap: 20px !important;
+            }
+
+            /* Mejorar la legibilidad en móvil */
+            body {
+                font-size: 16px;
+                line-height: 1.6;
+            }
+
+            /* Ajustar tamaño de texto en tarjetas */
+            .benefit-card h4 {
+                font-size: 1.1rem;
+                margin-bottom: 10px;
+            }
+
+            .benefit-card p {
+                font-size: 0.9rem;
+            }
+
+            /* Espaciado mejorado para el piano */
+            .piano-stairs h3 {
+                font-size: 1.3rem;
+                margin-bottom: 15px;
+            }
+
+            .piano-stairs p {
+                font-size: 0.95rem;
+                margin: 10px 0;
+            }
+
+            .piano-stairs ul {
+                padding-left: 20px;
+                margin: 15px 0;
+            }
+
+            .piano-stairs ul li {
+                margin-bottom: 8px;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Media query adicional para pantallas muy pequeñas */
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .section-title {
+                font-size: 1.2rem;
+            }
+
+            .section-icon {
+                font-size: 1.8rem;
+            }
+
+            .game-icon {
+                font-size: 2.5rem;
+            }
+
+            .piano-keys {
+                scale: 0.8;
+                transform-origin: center;
+            }
+
+            .level {
+                min-width: 200px;
+            }
+
+            .basketball-hoop {
+                font-size: 2rem;
+            }
+
+            .floating-elements {
+                font-size: 1.2rem;
+            }
+
+            .container {
+                padding: 5px;
+            }
+
+            .section {
+                padding: 15px 10px;
+            }
+
+            .proposal-section {
+                padding: 20px 10px;
             }
         }
     </style>
@@ -308,7 +563,6 @@
             <div class="game-icon">🎮</div>
             <h1>Gamificación y Juego: Más allá de jugar</h1>
             <p>¡Haz click en cada sección para explorar el mundo de la gamificación!</p>
-            <p>Astrid Carolina Torrado Remolina</p>
         </header>
 
         <div class="progress-bar">
